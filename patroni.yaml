@@ -1,0 +1,5 @@
+log:
+  level: INFO
+  dir: /var/log/postgres/
+  file_num: 10
+  file_size: 104857600
